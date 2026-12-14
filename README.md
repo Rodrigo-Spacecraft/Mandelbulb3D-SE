@@ -1,24 +1,13 @@
 # Mandelbulb3D SE
 
 Source code for the native macOS fractal application Mandelbulb3D SE.
-The `rel5` tag identifies the corresponding version 2.0.4 release source.
-This repository includes source, build scripts, resources, and tests, plus a Windows beta download. No prebuilt macOS application is included.
-
-## Mac download
-
-The Mac version of Mandelbulb3D SE is available on the Mac app store. [Mandelbulb3D SE](https://apps.apple.com/app/id6828890043)
-
-## Windows download
-
-[Download the latest Windows x64 beta](https://github.com/Rodrigo-Spacecraft/Mandelbulb3D-SE/raw/refs/heads/main/release/windows/Mandelbulb3D-SE-2.0.4-Windows-Download.zip)
-
-Extract the ZIP and run `Mandelbulb3D SE.exe`. See the included README for map installation instructions.
+The `rel5` tag identifies the corresponding version 2.0.5 release source.
+This repository distributes source, build scripts, resources, and tests; no prebuilt application is included.
 
 ## Requirements
 
 - An Apple Silicon Mac running macOS 12 or later.
 - Xcode or Apple's Command Line Tools, including Clang and the macOS SDK.
-- A current stable Rust toolchain installed with Cargo available on PATH.
 - GNU Make (the `make` supplied with the developer tools is sufficient).
 
 ## Build and run
@@ -26,12 +15,10 @@ Extract the ZIP and run `Mandelbulb3D SE.exe`. See the included README for map i
 ```sh
 git clone https://github.com/Rodrigo-Spacecraft/Mandelbulb3D-SE.git
 cd Mandelbulb3D-SE
-git checkout rel5
+git checkout rel3
 make -j4
 open "Mandelbulb3D SE.app"
 ```
-
-Cargo downloads the dependencies pinned in `rust-bridge/Cargo.lock` on the first build. The engine itself is included as a local path dependency in `vendor/mb3d-rs`. No developer account or private signing key is needed to build and run the locally ad-hoc-signed application.
 
 To create a locally runnable sandbox build:
 
@@ -42,7 +29,6 @@ open "release/local/Mandelbulb3D SE.app"
 
 The application uses user-selected file access and has no network entitlements. Build tools may download dependencies; the application itself does not require internet access.
 
-The alternative C engine can be built with `make ENGINE=c`; this creates `Mandelbulb3Dx.app`. The App Store application uses the Rust engine with the native AppKit interface.
 
 ## Tests
 
@@ -56,9 +42,7 @@ Some GPU tests require a compatible graphics device. The `x86::tests::f80_round_
 
 - `App.m` and UI includes: native macOS interface.
 - `renderer.c`, `scene.h`, and related headers: scene settings, serialization, native rendering integration, and the alternative C renderer.
-- `rust-bridge/`: static-library interface between the app and Rust engine.
 - `vendor/mb3d-rs/`: adapted rendering engine source.
-- `rust-assets/M3Formulas/`: formula definitions with author information.
 - `resources/`: application artwork, default maps, license notices, and sandbox metadata.
 - `tools/`: build, packaging, and formula-generation tools.
 
