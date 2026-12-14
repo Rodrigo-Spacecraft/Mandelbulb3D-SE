@@ -2,7 +2,17 @@
 
 Source code for the native macOS fractal application Mandelbulb3D SE.
 The `rel5` tag identifies the corresponding version 2.0.5 release source.
-This repository distributes source, build scripts, resources, and tests; no prebuilt application is included.
+This repository includes source, build scripts, resources, and tests, plus a Windows download. The Mac application is available on the Mac App Store.
+
+## Mac download
+
+The Mac version of Mandelbulb3D SE is available on the Mac App Store: [Mandelbulb3D SE](https://apps.apple.com/app/id6828890043).
+
+## Windows download
+
+[Download Mandelbulb3D SE 2.0.5 for Windows x64](https://github.com/Rodrigo-Spacecraft/Mandelbulb3D-SE/raw/refs/heads/main/release/windows/Mandelbulb3D-SE-2.0.5-windows-x64.zip)
+
+Extract the ZIP and run `Mandelbulb3D SE.exe`. See the included README for map installation instructions.
 
 ## Requirements
 
