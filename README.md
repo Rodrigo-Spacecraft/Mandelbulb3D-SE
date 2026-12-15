@@ -10,7 +10,7 @@ The Mac version of Mandelbulb3D SE is available on the Mac App Store: [Mandelbul
 
 ## Windows download
 
-[Download Mandelbulb3D SE 2.0.5 for Windows x64](https://github.com/Rodrigo-Spacecraft/Mandelbulb3D-SE/raw/refs/heads/main/release/windows/Mandelbulb3D-SE-2.0.5-windows-x64.zip)
+[Download Mandelbulb3D SE 2.0.6 for Windows x64](https://github.com/Rodrigo-Spacecraft/Mandelbulb3D-SE/raw/refs/heads/main/release/windows/Mandelbulb3D-SE-2.0.6-windows-x64.zip)
 
 Extract the ZIP and run `Mandelbulb3D SE.exe`. See the included README for map installation instructions.
 
